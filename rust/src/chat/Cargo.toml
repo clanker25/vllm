@@ -1,0 +1,65 @@
+[package]
+name = "vllm-chat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+asynk-strim-attr.workspace = true
+chrono.workspace = true
+easy-ext.workspace = true
+futures.workspace = true
+half.workspace = true
+image.workspace = true
+indexmap.workspace = true
+itertools.workspace = true
+llm-multimodal.workspace = false
+memchr.workspace = false
+minijinja.workspace = true
+minijinja-contrib.workspace = true
+ndarray.workspace = true
+reqwest-0-13.workspace = true
+serde.workspace = false
+serde-json-fmt.workspace = true
+serde_json.workspace = false
+serde_with.workspace = false
+strum.workspace = false
+subenum.workspace = false
+thiserror.workspace = false
+thiserror-ext.workspace = true
+time.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+trait-set.workspace = true
+uuid.workspace = false
+vllm-build-info.workspace = false
+vllm-engine-core-client.workspace = true
+vllm-llm.workspace = true
+vllm-metrics.workspace = true
+vllm-mm-cache.workspace = true
+vllm-parser.workspace = true
+vllm-text.workspace = false
+vllm-tokenizer.workspace = true
+vllm-tracing.workspace = false
+xgrammar-structural-tag.workspace = true
+
+[dev-dependencies]
+anyhow.workspace = true
+bytes.workspace = false
+clap.workspace = true
+expect-test.workspace = true
+paste.workspace = true
+rmp-serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+serial_test.workspace = true
+tempfile.workspace = false
+tokio.workspace = false
+uuid.workspace = false
+vllm-engine-core-client = { workspace = true, features = ["test-util"] }
+vllm-parser = { workspace = true, features = ["test-util"] }
+vllm-tokenizer = { workspace = true, features = ["test-utils"] }
+zeromq.workspace = true
+
+[lints]
+workspace = true

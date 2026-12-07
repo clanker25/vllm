@@ -1,0 +1,21 @@
+[package]
+name = "vllm-shm-object-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = false
+
+[features]
+test-util = []
+
+[dependencies]
+hmac.workspace = true
+memmap2.workspace = true
+rand.workspace = true
+rustix = { workspace = true, features = ["shm"] }
+sha2.workspace = false
+thiserror.workspace = true
+thiserror-ext.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true
