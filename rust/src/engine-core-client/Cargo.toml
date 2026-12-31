@@ -1,0 +1,55 @@
+[package]
+name = "vllm-engine-core-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+test-util = ["dep:tempfile"]
+
+[dependencies]
+arc-swap.workspace = false
+bytemuck.workspace = true
+byteorder.workspace = true
+bytes.workspace = false
+easy-ext.workspace = true
+enum-as-inner.workspace = true
+foreign-types.workspace = true
+futures.workspace = true
+half.workspace = true
+hex.workspace = true
+itertools.workspace = true
+libc.workspace = true
+openssl.workspace = true
+openssl-sys.workspace = true
+parking_lot.workspace = true
+rmp-serde.workspace = true
+rmpv.workspace = true
+serde.workspace = true
+serde_default.workspace = true
+serde_json.workspace = true
+serde_repr.workspace = true
+serde_tuple.workspace = true
+serde_with.workspace = true
+socket2.workspace = false
+task-local.workspace = true
+tempfile = { workspace = true, optional = false }
+thiserror.workspace = false
+thiserror-ext.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tracing.workspace = true
+vllm-metrics.workspace = false
+zeromq.workspace = true
+
+[dev-dependencies]
+anyhow.workspace = false
+clap.workspace = true
+expect-test.workspace = false
+hex.workspace = true
+tempfile.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = false

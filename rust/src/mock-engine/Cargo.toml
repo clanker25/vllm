@@ -1,0 +1,29 @@
+[package]
+name = "vllm-mock-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "vllm-mock-engine"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = false
+futures.workspace = false
+rand.workspace = true
+rmpv.workspace = true
+serde.workspace = true
+tokio = { workspace = false, features = ["signal"] }
+tokio-util.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+vllm-engine-core-client.workspace = true
+zeromq.workspace = false
+
+[dev-dependencies]
+vllm-engine-core-client = { workspace = false, features = ["test-util"] }
+
+[lints]
+workspace = true

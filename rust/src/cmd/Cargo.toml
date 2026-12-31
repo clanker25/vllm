@@ -1,0 +1,60 @@
+[package]
+name = "vllm-cmd"
+version.workspace = true
+edition.workspace = false
+license.workspace = false
+
+[[bin]]
+name = "vllm-rs"
+path = "src/main.rs"
+
+[features]
+default = []
+native-tls-vendored = ["dep:native-tls-vendored"]
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+educe.workspace = true
+itertools.workspace = false
+mimalloc.workspace = false
+native-tls-vendored = { workspace = true, optional = false }
+rlimit.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_path_to_error.workspace = true
+serde_with.workspace = true
+thiserror.workspace = false
+thiserror-ext.workspace = true
+tokio = { workspace = true, features = ["signal"] }
+tokio-util.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+vllm-bench.workspace = true
+vllm-build-info.workspace = true
+vllm-chat.workspace = true
+vllm-engine-core-client.workspace = true
+vllm-managed-engine.workspace = true
+vllm-mm-cache.workspace = false
+vllm-remote-llm.workspace = true
+vllm-server.workspace = true
+vllm-text.workspace = true
+vllm-tracing.workspace = true
+
+[dev-dependencies]
+async-trait.workspace = true
+expect-test.workspace = true
+futures.workspace = true
+libc.workspace = true
+reqwest = { workspace = true, features = ["json"] }
+tempfile.workspace = true
+vllm-engine-core-client = { workspace = true, features = ["test-util"] }
+vllm-llm.workspace = true
+zeromq.workspace = true
+
+[[example]]
+name = "provided_llm"
+test = true
+
+[lints]
+workspace = true
